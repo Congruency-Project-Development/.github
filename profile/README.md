@@ -1,0 +1,52 @@
+# Congruency Projects
+
+Congruency Projects is the software development arm of Mind Collective SRL. Gary Bridgeman runs it from Brussels.
+
+The projects share one concern: continuity. People and AI systems both lose context. The aim is to build systems that keep a record a person can check, and that make decisions explicit without hiding how a result was produced.
+
+## Applications
+
+| Project | Purpose | Status |
+| --- | --- | --- |
+| **ExoLog** | A memory log for people who cannot replay their past, including those with aphantasia or SDAM | Working beta, not yet open to the public. AI features will be off when the beta opens. See [exolog.app](https://exolog.app) |
+| **Territory** | An oral-first language learning app designed around dyslexia. The learner's own errors shape the next session. The first version teaches French to English speakers | Personal prototype |
+| **Personal assistant** | A local-first assistant for one person, with memory the user can inspect | Architecture planning. No implementation yet |
+
+## Development method: one human in the loop
+
+These systems are built by one person working with AI agents. **ICM Governance** is the method. It is designed for that situation rather than for a team.
+
+Each task has one bounded Work Packet that records its scope, evidence and next action. The human and the agents review different things.
+
+| Who | Question | What they review |
+| --- | --- | --- |
+| Agent reviewer | Does this exact revision meet its specification? | Tests, criteria, evidence and regressions |
+| Human | Should this exist, and should it be released? | Purpose, scope, risk, unresolved findings and release |
+
+Neither replaces the other. Human approval does not turn a failed check into a pass. An agent's acceptance does not authorise a release.
+
+An agent never reviews work it produced. This separates roles. It is not external assurance, because one person administers the whole system. Work that needs external assurance needs an outside assessor.
+
+Separate Builder, Reviewer and Verifier pilots test whether review evidence can be signed and checked. They use synthetic tasks.
+
+## Principles
+
+**People decide.** Merges, releases and material product decisions stay with the owner. Agents propose, build and check within a stated scope.
+
+**State lives in the repository.** Goals, decisions and progress are written down where they can be inspected. Chat history is not the record.
+
+**Abstention over invention.** A system should say when it lacks evidence. It should not fill the gap.
+
+**Private by default.** Personal data stays private unless its owner chooses otherwise. Documentation states what the operator can and cannot see.
+
+**Claims match what is built.** Planned features are labelled as planned. A passing test is evidence for what it tests and nothing more.
+
+## Repository status
+
+Most repositories are private. They contain working software, prototypes and specifications at different stages. Treat everything as work in progress unless its own README says otherwise.
+
+No licence has been granted for any repository. Public visibility does not give permission to reuse the contents.
+
+## Contact
+
+For ExoLog, write to hello@exolog.app.
