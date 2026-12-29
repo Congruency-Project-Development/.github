@@ -14,7 +14,7 @@ The projects share one concern: continuity. People and AI systems both lose cont
 
 ## Development method: one human in the loop
 
-These systems are built by one person working with AI agents. The method is **Congruency Governance**. Congruency here means that the record, the evidence and the authority agree before work moves forward.
+These systems are built by one person working with AI agents. The method is **Congruency Governance**. Congruency means that distinct parts can work together without ruling each other out. It is required before work moves forward, but it does not authorise the work.
 
 The method builds on Interpretable Context Methodology (ICM) by Jake Van Clief and David McDermott, which uses folders and plain text files to guide an AI agent through each stage of a task ([paper](https://arxiv.org/abs/2603.16021)). Congruency Governance adds separate planning, building and review assignments, assurance levels and release rules. It is an independent adaptation and is not endorsed by the authors.
 
