@@ -47,7 +47,7 @@ Separate Builder, Reviewer and Verifier pilots test whether review evidence can 
 
 Most repositories are private. They contain working software, prototypes and specifications at different stages. Treat everything as work in progress unless its own README says otherwise.
 
-No licence has been granted for any repository. Public visibility does not give permission to reuse the contents.
+Each repository states its own licence. Where there is no licence file, no permission to reuse the contents has been granted.
 
 ## Contact
 
