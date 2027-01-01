@@ -11,6 +11,7 @@ The projects share one concern: continuity. People and AI systems both lose cont
 | **ExoLog** | A memory log for people who cannot replay their past, including those with aphantasia or SDAM | Working beta, not yet open to the public. AI features will be off when the beta opens. See [exolog.app](https://exolog.app) |
 | **Territory** | An oral-first language learning app designed around dyslexia. The learner's own errors shape the next session. The first version teaches French to English speakers | Personal prototype |
 | **Personal assistant** | A local-first assistant for one person, with memory the user can inspect | Architecture planning. No implementation yet |
+| **Agent Payment Inspector** | An offline checker for x402 payments. It is a free tool that checks whether the documents from one x402 payment agree with each other |
 
 ## Development method: one human in the loop
 
